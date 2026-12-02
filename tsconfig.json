@@ -1,0 +1,1 @@
+{"extends":"@docusaurus/tsconfig","include":["docusaurus.config.ts","sidebars.ts","src/**/*.tsx"]}
